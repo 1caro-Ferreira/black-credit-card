@@ -17,11 +17,12 @@
 }
 
 .card {
-	width: 500px;
-	height: 300px;
-	color: #fff;
-	cursor: pointer;
-	perspective: 1000px;
+	width: 90%;
+    max-width: 500px;
+    aspect-ratio: 5 / 3;
+    color: #fff;
+    cursor: pointer;
+    perspective: 1000px;
 }
 
 .card-inner{
@@ -118,6 +119,112 @@
 	transform: rotateY(180deg);
 }
 
-.card:hover .card-inner{
-	transform: rotateY(-180deg);
+.card.flip .card-inner{
+    transform: rotateY(-180deg);
+}
+
+/*Tablets*/
+
+@media (max-width: 768px){
+
+    .card{
+        width: 400px;
+        height: 240px;
+    }
+
+    .card-num{
+        font-size: 24px;
+    }
+
+    .card-holder{
+        font-size: 13px;
+    }
+
+    .name{
+        font-size: 18px;
+    }
+
+    .card-cvv p{
+        font-size: 18px;
+    }
+
+}
+
+/*Celulares*/
+
+@media (max-width: 480px){
+
+.card{
+    max-width: 320px;
+}
+    .container{
+        padding: 20px;
+    }
+
+   .card-holder{
+    font-size: 8px;
+    margin-top: 18px;
+}
+
+.name{
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.front, .back{
+    padding: 15px;
+}
+    .card-num{
+    font-size: 18px;
+}
+    .card-holder, .name{
+    justify-content: space-between;
+}
+
+    .bar{
+        height: 45px;
+    }
+
+    .card-cvv{
+        margin-top: 15px;
+    }
+
+    .card-cvv p{
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+
+    .card-text{
+        margin-top: 20px;
+        font-size: 10px;
+    }
+
+    .signature{
+        margin-top: 5px;
+    }
+
+    .signature img{
+        width: 50px;
+    }
+}
+
+@media (max-width: 360px){
+
+    .card{
+        max-width: 290px;
+        height: 180px;
+    }
+
+    .card-num{
+        font-size: 15px;
+    }
+
+    .name{
+        font-size: 12px;
+    }
+
+    .card-text{
+        font-size: 9px;
+    }
+
 }
